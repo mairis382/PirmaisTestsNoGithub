@@ -1,1 +1,2 @@
 # PirmaisTestsNoGithub
+Sveiks no GitHub
